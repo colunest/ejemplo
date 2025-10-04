@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurante La Abuela</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; padding:0; }
+    header { background: url('comida.jpg') center/cover; color: white; text-align: center; padding: 80px 20px; }
+    header h1 { font-size: 2.5em; }
+    header p { font-size: 1.2em; margin: 10px 0; }
+    header a { background: #e63946; color: white; padding: 15px 30px; text-decoration: none; border-radius: 5px; }
+    section { padding: 40px 20px; text-align: center; }
+    .benefits { display: flex; justify-content: space-around; }
+    .benefits div { width: 30%; }
+    footer { background: #333; color: white; padding: 20px; text-align: center; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>El sabor de casa en cada plato</h1>
+    <p>Comida casera, ingredientes frescos y entrega rápida en tu mesa.</p>
+    <a href="tel:+34600123456">Haz tu pedido ahora</a>
+  </header>
+
+  <section>
+    <h2>Por qué elegirnos</h2>
+    <div class="benefits">
+      <div><h3>Ingredientes frescos</h3><p>De productores locales cada día.</p></div>
+      <div><h3>Recetas auténticas</h3><p>El toque casero de la abuela.</p></div>
+      <div><h3>Entrega rápida</h3><p>Caliente en tu mesa en minutos.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Lo que dicen nuestros clientes</h2>
+    <p>“La mejor comida casera que he probado.” – Marta G.</p>
+    <p>“Como comer en casa de la abuela.” – Juan P.</p>
+    <p>“Rápidos, sabrosos y amables.” – Laura S.</p>
+  </section>
+
+  <section>
+    <h2>Haz tu pedido</h2>
+    <form>
+      <input type="text" placeholder="Tu nombre" required><br><br>
+      <input type="tel" placeholder="Tu teléfono" required><br><br>
+      <textarea placeholder="Tu pedido o mensaje"></textarea><br><br>
+      <button type="submit">Enviar pedido</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>📍 Calle Mayor 12, Ciudad</p>
+    <p>⏰ Abierto: Lunes a domingo 12:00–23:00</p>
+    <p>📞 +34 600 123 456</p>
+  </footer>
+</body>
+</html>
